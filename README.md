@@ -62,3 +62,4 @@ Set the capture hotkey before anything else. The default collides with shortcuts
 Apowersoft Screenshot Pro is a product of Apowersoft. All trademarks belong to their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:df73e42af7 -->
+
